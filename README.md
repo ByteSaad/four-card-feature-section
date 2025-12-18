@@ -55,8 +55,8 @@ Users should be able to:
 
 Using `clamp()` allowed me to create fluid typography that scales smoothly with screen size while staying within defined limits:
 
-```css
-font-size: clamp(1.5rem, 1rem + 1.333vw, 2rem);
+`` css
+font-size: clamp(1.5rem, 1rem + 1.333vw, 2rem); ``
 
 This ensures the heading text:  
 - Never becomes too small on mobile  
